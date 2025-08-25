@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Prasath K - Professional Portfolio</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Roboto+Slab&display=swap" rel="stylesheet" />
+
+<style>
+  /* Reset */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Body */
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Main container */
+  .container {
+    max-width: 1000px;
+    width: 100%;
+    background: #121212;
+    padding: 60px 70px;
+    border-radius: 16px;
+    box-shadow: 0 0 40px #1db954aa;
+  }
+
+  /* Header */
+  header {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+
+  header h1 {
+    font-family: 'Roboto Slab', serif;
+    font-size: 3.8rem;
+    color: #1db954;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+  }
+
+  header h2 {
+    font-weight: 400;
+    font-size: 1.6rem;
+    color: #aaa;
+    letter-spacing: 2px;
+  }
+
+  /* Section titles */
+  h3.section-title {
+    font-family: 'Roboto Slab', serif;
+    font-size: 2.2rem;
+    color: #1db954;
+    border-bottom: 4px solid #1db954;
+    padding-bottom: 10px;
+    margin-bottom: 40px;
+  }
+
+  /* About */
+  section.about p {
+    font-size: 1.25rem;
+    max-width: 850px;
+    margin: 0 auto 50px auto;
+    color: #d0d0d0;
+  }
+
+  /* Skills */
+  section.skills ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 60px;
+  }
+
+  section.skills ul li {
+    background: #222;
+    padding: 22px 38px;
+    border-radius: 50px;
+    box-shadow: 0 0 30px #1db954aa;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #eee;
+    min-width: 220px;
+    text-align: center;
+    transition: background 0.3s ease, color 0.3s ease;
+    cursor: default;
+  }
+
+  section.skills ul li:hover {
+    background: #1db954;
+    color: #000;
+  }
+
+  /* Achievements */
+  section.achievements ul {
+    max-width: 900px;
+    margin: 0 auto 60px auto;
+    list-style: inside disc;
+    color: #ccc;
+    font-size: 1.15rem;
+  }
+
+  section.achievements ul li {
+    margin-bottom: 15px;
+  }
+
+  /* Contact */
+  section.contact {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  section.contact p {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+  }
+
+  a.email-btn {
+    background: transparent;
+    border: 3px solid #1db954;
+    color: #1db954;
+    padding: 16px 50px;
+    border-radius: 50px;
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+  }
+
+  a.email-btn:hover {
+    background: #1db954;
+    color: #000;
+    box-shadow: 0 0 20px #1db954;
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    color: #555;
+    font-size: 0.9rem;
+    margin-top: 50px;
+  }
+
+  /* Responsive */
+  @media (max-width: 1024px) {
+    .container {
+      padding: 50px 40px;
+    }
+    header h1 {
+      font-size: 3rem;
+    }
+    section.skills ul li {
+      min-width: 180px;
+      font-size: 1.1rem;
+      padding: 18px 30px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .container {
+      padding: 40px 30px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    section.skills ul {
+      gap: 20px;
+    }
+    section.skills ul li {
+      min-width: 140px;
+      font-size: 1rem;
+      padding: 16px 24px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    body {
+      padding: 30px 12px;
+    }
+    .container {
+      padding: 30px 20px;
+    }
+    header h1 {
+      font-size: 2rem;
+    }
+    header h2 {
+      font-size: 1.1rem;
+    }
+    section.about p {
+      font-size: 1rem;
+    }
+    section.skills ul {
+      flex-direction: column;
+      gap: 15px;
+    }
+    section.skills ul li {
+      min-width: 100%;
+      padding: 15px 20px;
+      font-size: 1rem;
+    }
+    section.achievements ul {
+      font-size: 1rem;
+    }
+    section.contact p {
+      font-size: 1.1rem;
+    }
+    a.email-btn {
+      padding: 14px 35px;
+      font-size: 1.1rem;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>KASI PRASATH K</h1>
+      <h2>B.Tech IT Student | NPR College, Natham</h2>
+    </header>
+
+    <section class="about">
+      <h3 class="section-title">About Me</h3>
+      <p>
+        I am Kasiprasath K from Madurai, currently pursuing B.Tech in Information Technology at NPR College. 
+        I have completed technical courses in Generative AI, Power BI, and have strong problem-solving skills.
+        I am passionate about leveraging technology to solve real-world problems and continuously improving my skillset.
+      </p>
+    </section>
+
+    <section class="skills">
+      <h3 class="section-title">Technical Skills</h3>
+      <ul>
+        <li>Generative AI (Completed Courses)</li>
+        <li>Power BI (Data Visualization & Analysis)</li>
+        <li>Problem Solving & Analytical Thinking</li>
+      </ul>
+    </section>
+
+    <section class="achievements">
+      <h3 class="section-title">Achievements</h3>
+      <ul>
+        <li>Maintained a consistent CGPA of 8.0 throughout my B.Tech program.</li>
+        <li>Received “Best Project Award” for innovative use of Power BI in data analytics.</li>
+        <li>Completed multiple online certifications in Generative AI and Data Science.</li>
+        <li>Active participant in coding competitions and hackathons at college level.</li>
+        <li>Volunteered as a technical mentor for junior students in problem-solving workshops.</li>
+      </ul>
+    </section>
+
+    <section class="contact">
+      <h3 class="section-title">Contact Me</h3>
+      <p>Feel free to reach out to me for collaborations or opportunities.</p>
+      <a href="mailto:kprasath275@gmail.com" class="email-btn">kprasath275@gmail.com</a>
+    </section>
+
+    <footer>
+      &copy; 2025 Kasiprasath K. All rights reserved and belongs to prasathk.
+    </footer>
+  </div>
+</body>
+</html>
